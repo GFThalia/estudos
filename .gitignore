@@ -1,0 +1,17 @@
+# Dependências Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Builds e compilados
+dist/
+build/
+.angular/
+*.class
+
+# Variáveis de ambiente e sistema
+.env
+.env.local
+.DS_Store
+Thumbs.db
